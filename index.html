@@ -555,7 +555,7 @@
             color: #818cf8;
         }
 
-        .badge-etl {
+        .badge-ml {
             top: -6%;
             right: 18%;
             animation: floatBadge5 4.8s ease-in-out infinite;
@@ -1534,8 +1534,8 @@
                     <div class="floating-badge badge-tableau">
                         <i class="fa-solid fa-chart-line"></i> Tableau
                     </div>
-                    <div class="floating-badge badge-etl">
-                        <i class="fa-solid fa-vial-circle-check"></i> ETL / QA
+                    <div class="floating-badge badge-ml">
+                        <i class="fa-solid fa-brain"></i> Machine Learning
                     </div>
                 </div>
 
@@ -1548,7 +1548,7 @@
                         <div class="widget-controls">
                             <button class="tab-btn active" onclick="switchChartTab('queries')">Queries</button>
                             <button class="tab-btn" onclick="switchChartTab('skills')">Skills</button>
-                            <button class="tab-btn" onclick="switchChartTab('quality')">ETL QA</button>
+                            <button class="tab-btn" onclick="switchChartTab('ml')">Machine Learning</button>
                         </div>
                     </div>
 
@@ -1618,7 +1618,7 @@
 
                     <div class="strength-pills">
                         <span class="strength-pill">Data Validation</span>
-                        <span class="strength-pill">ETL QA Testing</span>
+                        <span class="strength-pill">Machine Learning</span>
                         <span class="strength-pill">BI Dashboards</span>
                         <span class="strength-pill">Root Cause Analysis</span>
                     </div>
@@ -1643,7 +1643,7 @@
                 <button class="filter-btn" onclick="filterSkills('prog')">Programming & Analytics</button>
                 <button class="filter-btn" onclick="filterSkills('sql')">SQL & Databases</button>
                 <button class="filter-btn" onclick="filterSkills('bi')">BI & Visualization</button>
-                <button class="filter-btn" onclick="filterSkills('qa')">Data Quality & Testing</button>
+                <button class="filter-btn" onclick="filterSkills('ml')">Machine Learning</button>
                 <button class="filter-btn" onclick="filterSkills('tools')">Cloud & Tools</button>
             </div>
 
@@ -1706,20 +1706,22 @@
                     </div>
                 </div>
 
-                <!-- 4. QA & Testing -->
-                <div class="skill-card" data-category="qa">
+                <!-- 4. Machine Learning -->
+                <div class="skill-card" data-category="ml">
                     <div class="skill-icon-header">
-                        <div class="skill-icon-box"><i class="fa-solid fa-vial-circle-check"></i></div>
-                        <h3>Data Quality & Testing</h3>
+                        <div class="skill-icon-box"><i class="fa-solid fa-brain"></i></div>
+                        <h3>Machine Learning & Modeling</h3>
                     </div>
                     <div class="skill-tags">
-                        <span class="skill-tag">Data Validation</span>
-                        <span class="skill-tag">ETL Testing</span>
-                        <span class="skill-tag">Data Quality</span>
-                        <span class="skill-tag">Source-to-Target Validation</span>
-                        <span class="skill-tag">Functional Testing</span>
-                        <span class="skill-tag">End-to-End Testing</span>
-                        <span class="skill-tag">RCA</span>
+                        <span class="skill-tag">Machine Learning</span>
+                        <span class="skill-tag">Scikit-learn</span>
+                        <span class="skill-tag">Predictive Modeling</span>
+                        <span class="skill-tag">Supervised Learning</span>
+                        <span class="skill-tag">Classification Algorithms</span>
+                        <span class="skill-tag">Regression Analysis</span>
+                        <span class="skill-tag">Feature Engineering</span>
+                        <span class="skill-tag">Model Evaluation</span>
+                        <span class="skill-tag">Hyperparameter Tuning</span>
                     </div>
                 </div>
 
@@ -2034,7 +2036,7 @@
             <div class="contact-box">
                 <h2>Let's Connect</h2>
                 <p>
-                    I am open to opportunities in Data Analytics, Business Intelligence, Data Quality, ETL Testing, and QE/Data Testing.
+                    I am open to opportunities in Data Analytics, Business Intelligence, Machine Learning, and Data Science.
                 </p>
 
                 <div class="contact-buttons">
@@ -2220,10 +2222,10 @@
                 borderColor: '#3b82f6',
                 backgroundColor: 'rgba(59, 130, 246, 0.15)'
             },
-            quality: {
-                labels: ['Source-Target', 'Schema Val', 'Null Checks', 'Duplicate QA', 'Type Check', 'ETL Rules'],
-                data: [96, 94, 98, 99, 95, 92],
-                label: 'ETL & Data Quality Pass Rate (%)',
+            ml: {
+                labels: ['Regression', 'Classification', 'Clustering', 'Scikit-learn', 'Model Eval', 'Feature Eng'],
+                data: [92, 90, 86, 95, 88, 91],
+                label: 'Machine Learning Model Accuracy (%)',
                 borderColor: '#10b981',
                 backgroundColor: 'rgba(16, 185, 129, 0.15)'
             }
